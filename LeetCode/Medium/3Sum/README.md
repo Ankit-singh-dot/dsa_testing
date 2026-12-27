@@ -7,12 +7,12 @@
 | **Language** | cpp |
 | **Solved On** | December 28, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/3sum/) |
-| **Runtime** | 49 ms |
-| **Memory** | 28.7 MB |
+| **Runtime** | 45 ms |
+| **Memory** | 29.2 MB |
 
 ## Approach
 
-revison needed 
+revision is important 
 
 ## Problem Description
 
